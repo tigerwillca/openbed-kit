@@ -62,18 +62,17 @@
     }
     .price-block strong { font-size: 28px; display: block; line-height: 1.1; }
     .price-block span { font-size: 14px; color: var(--muted); }
-    .btn {
+    .btn-pending {
       display: inline-block;
-      background: var(--accent);
-      color: #fff;
-      text-decoration: none;
+      background: var(--soft);
+      color: var(--accent);
+      border: 1.5px solid var(--accent);
       font-weight: 700;
-      font-size: 17px;
-      padding: 15px 28px;
+      font-size: 16px;
+      padding: 14px 24px;
       border-radius: 10px;
-      transition: background 0.15s ease;
+      cursor: default;
     }
-    .btn:hover { background: var(--accent-dark); }
     section {
       background: var(--card);
       border: 1px solid var(--border);
@@ -89,6 +88,10 @@
     ol, ul { padding-left: 20px; }
     li { margin-bottom: 10px; }
     li:last-child { margin-bottom: 0; }
+    .faq-item { margin-bottom: 14px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-item strong { display: block; margin-bottom: 2px; }
+    .faq-item p { color: var(--muted); font-size: 15px; }
     .note {
       font-size: 14px;
       color: var(--muted);
@@ -115,7 +118,7 @@
         <strong>$79 one-time download</strong>
         <span>Instant 4-file zip · No subscription · No software to learn</span>
       </div>
-      <a class="btn" href="#checkout-pending">Get OpenBed Kit — $79</a>
+      <span class="btn-pending" aria-disabled="true">Checkout Link Coming Soon — $79</span>
     </div>
 
     <section>
@@ -136,6 +139,26 @@
         <li><strong>Friday (10 min):</strong> Log replies in the CSV and send the 1-line follow-up to anyone who hasn't answered.</li>
       </ol>
       <p class="note">One move-in filled directly pays for the kit 50 times over.</p>
+    </section>
+
+    <section>
+      <h2>Quick FAQ</h2>
+      <div class="faq-item">
+        <strong>Is this a subscription?</strong>
+        <p>No. $79 once for the 4-file zip download, yours to keep and reuse every time a bed opens.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Do I need any software or a CRM?</strong>
+        <p>No. The emails and scripts are plain text you copy into your regular business email, and the tracker opens in Excel or Google Sheets.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Who is this built for?</strong>
+        <p>Solo owners and administrators of small (6-bed) California RCFEs who want direct local referrals instead of paying placement agencies.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Does this include coaching or legal advice?</strong>
+        <p>No. Digital download only — no coaching calls, paid ads, or legal/licensing advice.</p>
+      </div>
     </section>
 
     <footer>
