@@ -103,6 +103,71 @@
       color: var(--muted);
       margin-top: 28px;
     }
+    .checkout { width: 100%; min-width: 0; }
+    .checkout-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .checkout-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 52px;
+      padding: 14px 20px;
+      border: 1.5px solid var(--accent);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.3;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .checkout-btn svg { width: 20px; height: 20px; flex: none; }
+    .checkout-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(22, 84, 63, 0.16);
+    }
+    .checkout-primary:hover {
+      background: var(--accent-dark);
+      border-color: var(--accent-dark);
+    }
+    .checkout-secondary {
+      background: var(--card);
+      color: var(--accent-dark);
+      border-color: var(--accent);
+    }
+    .checkout-secondary:hover {
+      background: var(--soft);
+      border-color: var(--accent);
+    }
+    .checkout-btn:focus-visible {
+      outline: 3px solid var(--accent-dark);
+      outline-offset: 3px;
+    }
+    .checkout-trust {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.5;
+      text-align: center;
+    }
+    @media (min-width: 600px) {
+      .cta-box { padding: 28px; gap: 22px; }
+      .checkout-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 599px) {
+      .cta-box { padding: 20px 16px; gap: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .checkout-btn { transition: none; }
+    }
   </style>
 </head>
 <body>
@@ -118,7 +183,13 @@
         <strong>$79 one-time download</strong>
         <span>Instant 4-file zip · No subscription · No software to learn</span>
       </div>
-      <a class="btn-pending" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=willjrca%40yahoo.com&amp;amount=79.00&amp;currency_code=USD&amp;item_name=OpenBed%20Kit&amp;no_shipping=1&amp;return=https%3A%2F%2Ftigerwillca.github.io%2Fopenbed-kit%2Fthanks-07b9cc8f83f0a3f3%2F&amp;rm=1">Buy with PayPal — $79</a>
+      <div class="checkout" role="group" aria-label="Choose a payment method">
+        <div class="checkout-actions">
+          <a class="checkout-btn checkout-primary" href="https://buy.stripe.com/9B628r7ItcFR87B627eUU00" aria-describedby="checkout-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2.5"></rect><path d="M3 10h18M7 15h3"></path></svg><span>Pay with card — $79</span></a>
+          <a class="checkout-btn checkout-secondary" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&amp;business=willjrca%40yahoo.com&amp;amount=79.00&amp;currency_code=USD&amp;item_name=OpenBed%20Kit&amp;no_shipping=1&amp;return=https%3A%2F%2Ftigerwillca.github.io%2Fopenbed-kit%2Fthanks-07b9cc8f83f0a3f3%2F&amp;rm=1" aria-describedby="checkout-trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2H5a2 2 0 0 1-2-2"></path><path d="M16 14h.01" stroke-width="2.8"></path></svg><span>Pay with PayPal</span></a>
+        </div>
+        <p class="checkout-trust" id="checkout-trust">One-time $79 · Instant download · No subscription</p>
+      </div>
     </div>
 
     <section>
