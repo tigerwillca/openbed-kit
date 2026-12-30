@@ -3,7 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>OpenBed Kit — Fill Open RCFE Beds Without Agency Fees</title>
+  <title>OpenBed Kit — Local Referral Templates for California RCFEs</title>
+  <meta name="description" content="Ready-to-edit referral emails, a hospital call script, and an outreach tracker for small California board-and-care homes. Download once for $79." />
+  <link rel="canonical" href="https://tigerwillca.github.io/openbed-kit/" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="theme-color" content="#1f6f54" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="OpenBed Kit" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="OpenBed Kit — Local Referral Templates for California RCFEs" />
+  <meta property="og:description" content="Ready-to-edit referral emails, a hospital call script, and an outreach tracker for small California board-and-care homes. Download once for $79." />
+  <meta property="og:url" content="https://tigerwillca.github.io/openbed-kit/" />
+  <meta property="og:image" content="https://tigerwillca.github.io/openbed-kit/og-image.png" />
+  <meta property="og:image:secure_url" content="https://tigerwillca.github.io/openbed-kit/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="OpenBed Kit: local referral templates for small California board-and-care homes. Four files, $79 one-time download." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="OpenBed Kit — Local Referral Templates for California RCFEs" />
+  <meta name="twitter:description" content="Ready-to-edit referral emails, a hospital call script, and an outreach tracker for small California board-and-care homes. Download once for $79." />
+  <meta name="twitter:image" content="https://tigerwillca.github.io/openbed-kit/og-image.png" />
+  <meta name="twitter:image:alt" content="OpenBed Kit: local referral templates for small California board-and-care homes. Four files, $79 one-time download." />
   <style>
     :root {
       --bg: #faf9f6;
@@ -168,20 +191,265 @@
     @media (prefers-reduced-motion: reduce) {
       .checkout-btn { transition: none; }
     }
+
+    :root {
+      --bg: #f8f4eb;
+      --card: #fffefa;
+      --ink: #20312a;
+      --muted: #526057;
+      --border: #e4dfd2;
+      --soft: #eaf1e9;
+    }
+    html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+    body { padding: 0 20px 48px; }
+    .wrap { max-width: 1040px; }
+    a:focus-visible { outline: 3px solid var(--accent-dark); outline-offset: 3px; }
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      text-decoration: none;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .brand img { width: 38px; height: 38px; display: block; }
+    .site-header nav { display: flex; gap: 24px; }
+    .site-header nav a {
+      color: var(--accent-dark);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 8px 0;
+    }
+    .site-header nav a:hover { text-decoration: underline; }
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      align-items: center;
+      gap: 48px;
+      padding: 64px 0 56px;
+    }
+    .badge {
+      background: #f5e5d5;
+      color: #7d4526;
+      letter-spacing: 0.05em;
+      font-size: 12px;
+      margin-bottom: 22px;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      font-size: clamp(38px, 5vw, 58px);
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      margin-bottom: 22px;
+      text-wrap: balance;
+    }
+    h1 em { color: var(--accent); font-style: normal; display: block; }
+    .subhead { font-size: 19px; line-height: 1.65; margin-bottom: 24px; max-width: 36em; }
+    .hero-points {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 14px;
+      color: var(--accent-dark);
+      font-weight: 600;
+    }
+    .hero-points li { margin: 0; }
+    .hero-points li::before { content: "✓"; margin-right: 7px; font-weight: 700; }
+    .cta-box, .cta-box { padding: 30px; gap: 24px; }
+    .cta-box {
+      margin: 0;
+      border-radius: 20px;
+      box-shadow: 0 16px 40px rgba(54, 62, 43, 0.09);
+      border-top: 4px solid var(--accent);
+    }
+    .price-block > .offer-kicker {
+      display: block;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    .price-block strong { font-size: 48px; letter-spacing: -0.035em; }
+    .price-block .price-unit {
+      display: inline;
+      font-size: 17px;
+      font-weight: 400;
+      color: var(--muted);
+      letter-spacing: 0;
+    }
+    .price-block > span { display: block; margin-top: 10px; font-size: 15px; }
+    .checkout-actions, .checkout-actions { grid-template-columns: 1fr; }
+    .content-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+    section { padding: 32px; border-radius: 18px; margin-bottom: 20px; }
+    .content-grid section { margin: 0; }
+    .kicker {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 28px;
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+    .includes { list-style: none; padding: 0; }
+    .includes li {
+      display: grid;
+      grid-template-columns: 34px minmax(0, 1fr);
+      gap: 14px;
+      padding: 18px 0;
+      margin: 0;
+      border-top: 1px solid var(--border);
+    }
+    .includes li:last-child { padding-bottom: 0; }
+    .file-num {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--soft);
+      color: var(--accent-dark);
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .includes h3 { font-size: 16px; line-height: 1.4; margin-bottom: 4px; }
+    .includes p { color: var(--muted); font-size: 15px; }
+    .steps { background: #eaf0e7; border-color: #dce6d7; }
+    .steps ol { list-style: none; padding: 0; }
+    .steps li {
+      margin: 0;
+      padding: 18px 0;
+      border-top: 1px solid #d3dfce;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .day {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      align-items: baseline;
+      margin-bottom: 5px;
+      color: var(--ink);
+    }
+    .day span { font-size: 12px; color: var(--accent-dark); font-weight: 600; }
+    .steps .note { border-top: 1px solid #d3dfce; padding-top: 16px; margin-top: 0; font-size: 13px; }
+    .faq-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 40px; }
+    .faq-item { margin: 0; }
+    .faq-item h3 { font-size: 16px; margin-bottom: 6px; }
+    .closing {
+      text-align: center;
+      padding: 32px 16px 8px;
+    }
+    .closing h2 { margin-bottom: 10px; }
+    .closing p { color: var(--muted); margin-bottom: 20px; }
+    .closing a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 48px;
+      padding: 12px 24px;
+      border: 1.5px solid var(--accent);
+      border-radius: 10px;
+      color: var(--accent-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .closing a:hover { background: var(--soft); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 24px;
+      margin-top: 36px;
+    }
+    @media (max-width: 799px) {
+      .hero { grid-template-columns: 1fr; gap: 28px; padding: 36px 0 36px; }
+      .content-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 599px) {
+      body { padding: 0 16px 36px; }
+      .site-header { padding: 16px 0; }
+      .brand { font-size: 20px; gap: 8px; }
+      .brand img { width: 32px; height: 32px; }
+      .site-header nav { gap: 16px; }
+      .site-header nav a { font-size: 13px; }
+      .hero { padding: 32px 0; }
+      .badge { font-size: 11px; margin-bottom: 16px; }
+      h1 { font-size: 40px; margin-bottom: 16px; }
+      .subhead { font-size: 17px; margin-bottom: 18px; }
+      .hero-points { gap: 6px 16px; font-size: 13px; }
+      .cta-box, .cta-box { padding: 22px 18px; gap: 20px; }
+      section { padding: 24px 20px; }
+      h2 { font-size: 25px; margin-bottom: 18px; }
+      .faq-grid { grid-template-columns: 1fr; gap: 22px; }
+      .includes li { grid-template-columns: 30px minmax(0, 1fr); gap: 12px; }
+      .file-num { width: 30px; height: 30px; }
+    }
+    @media (max-width: 359px) {
+      .site-header nav { gap: 10px; }
+      .site-header [href="#faq"] { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+      .price-block > .offer-kicker { display: block; margin: 0 0 10px; font-size: 12px; color: var(--accent); }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <div class="badge">OpenBed Kit · For 6-Bed California RCFEs</div>
-    <h1>Fill your next open bed without paying a placement agency $4,000.</h1>
-    <p class="subhead">
-      The exact 5 local referral emails, 30-second hospital discharge call script, simple outreach tracker, and privacy-safe Facebook post for small California board-and-care homes. Copy, paste, send today.
-    </p>
-
-    <div class="cta-box">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="#top"><img src="favicon.svg" width="38" height="38" alt="" />OpenBed Kit</a>
+      <nav aria-label="Page sections">
+        <a href="#inside">What's inside</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+  <main id="top">
+    <div class="hero">
+      <div class="hero-copy">
+        <div class="badge">For 6-Bed California RCFEs</div>
+        <h1>Know who to reach <em>when a bed opens.</em></h1>
+        <p class="subhead">
+          Introduce your California board-and-care home directly to hospitals and other local partners. OpenBed Kit gives you editable referral emails, a short call script, and a simple tracker, so you can build your own referral contacts.
+        </p>
+        <ul class="hero-points">
+          <li>No subscription</li>
+          <li>No CRM needed</li>
+          <li>Reuse whenever a bed opens</li>
+        </ul>
+      </div>
+    <div class="cta-box" id="get-kit">
       <div class="price-block">
-        <strong>$79 one-time download</strong>
-        <span>Instant 4-file zip · No subscription · No software to learn</span>
+        <span class="offer-kicker">The complete OpenBed Kit</span>
+        <strong>$79 <span class="price-unit">one-time</span></strong>
+        <span>Four downloadable files. Yours to keep.</span>
       </div>
       <div class="checkout" role="group" aria-label="Choose a payment method">
         <div class="checkout-actions">
@@ -191,50 +459,87 @@
         <p class="checkout-trust" id="checkout-trust">One-time $79 · Instant download · No subscription</p>
       </div>
     </div>
+    </div>
 
-    <section>
-      <h2>What's Inside the 4-File Kit</h2>
-      <ul>
-        <li><strong>5 Local Referral Emails + 1 Reply Note:</strong> Hospital discharge planner, elder-law attorney, geriatric care manager, Alzheimer's chapter, and hospice liaison.</li>
-        <li><strong>30-Second Discharge-Desk Call Script:</strong> Exact opener, voicemail wording, and callback line.</li>
-        <li><strong>1-Page Outreach Tracker (CSV):</strong> Partner, contact, date sent, and next follow-up — no CRM required.</li>
-        <li><strong>1 Privacy-Safe Facebook Post Template:</strong> City-only copy that never exposes a street address or personal phone number.</li>
+    <div class="content-grid">
+    <section id="inside">
+      <p class="kicker">Four files</p>
+      <h2>What's inside</h2>
+      <ul class="includes">
+        <li>
+          <span class="file-num" aria-hidden="true">01</span>
+          <div><h3>Five local referral emails and a reply note</h3>
+          <p>Write to hospital discharge planners, estate-planning offices, geriatric care managers, Alzheimer's Association chapters, and hospice liaisons.</p></div>
+        </li>
+        <li>
+          <span class="file-num" aria-hidden="true">02</span>
+          <div><h3>A 30-second discharge-desk call script</h3>
+          <p>Includes a short introduction, answers to common questions, a voicemail message, and a closing line.</p></div>
+        </li>
+        <li>
+          <span class="file-num" aria-hidden="true">03</span>
+          <div><h3>A one-page outreach tracker</h3>
+          <p>A CSV spreadsheet for tracking partners, contacts, dates sent, and next follow-ups.</p></div>
+        </li>
+        <li>
+          <span class="file-num" aria-hidden="true">04</span>
+          <div><h3>A privacy-minded Facebook post template</h3>
+          <p>Announce an open bed by naming your city, without sharing your street address, personal phone number, or resident details.</p></div>
+        </li>
       </ul>
     </section>
 
-    <section>
-      <h2>The 3-Step Weekly Referral Loop</h2>
+    <section class="steps" id="how-to-use">
+      <p class="kicker">About 45 minutes</p>
+      <h2>A simple weekly routine</h2>
       <ol>
-        <li><strong>Monday (20 min):</strong> Send the 5 email templates to 5 local partners in your city.</li>
-        <li><strong>Wednesday (15 min):</strong> Call 3 hospital or skilled-nursing discharge desks using the 30-second script.</li>
-        <li><strong>Friday (10 min):</strong> Log replies in the CSV and send the 1-line follow-up to anyone who hasn't answered.</li>
+        <li><div class="day"><strong>Start with email</strong><span>20 min</span></div>Personalize the emails and send them to five local partners in your city.</li>
+        <li><div class="day"><strong>Make a few calls</strong><span>15 min</span></div>Call three hospital or skilled-nursing discharge desks using the 30-second script.</li>
+        <li><div class="day"><strong>Keep track</strong><span>10 min</span></div>Log replies in the tracker. If someone hasn't answered, send one polite follow-up after 5–7 business days.</li>
       </ol>
-      <p class="note">One move-in filled directly pays for the kit 50 times over.</p>
+      <p class="note">The kit gives you a starting point for outreach. Whether a placement follows depends on your local contacts and their needs.</p>
     </section>
+    </div>
 
-    <section>
-      <h2>Quick FAQ</h2>
+    <section id="faq">
+      <h2>Frequently asked questions</h2>
+      <div class="faq-grid">
       <div class="faq-item">
-        <strong>Is this a subscription?</strong>
-        <p>No. $79 once for the 4-file zip download, yours to keep and reuse every time a bed opens.</p>
+        <h3>Who is this for?</h3>
+        <p>Owners and administrators of small California RCFEs, especially 6-bed board-and-care homes, who want to reach local referral partners directly.</p>
       </div>
       <div class="faq-item">
-        <strong>Do I need any software or a CRM?</strong>
-        <p>No. The emails and scripts are plain text you copy into your regular business email, and the tracker opens in Excel or Google Sheets.</p>
+        <h3>What format do the files come in?</h3>
+        <p>One ZIP download with three plain-text Markdown (.md) files and one CSV spreadsheet. Open the Markdown files in Notepad, TextEdit, or another text editor, and the CSV in Excel, Google Sheets, or Numbers.</p>
       </div>
       <div class="faq-item">
-        <strong>Who is this built for?</strong>
-        <p>Solo owners and administrators of small (6-bed) California RCFEs who want direct local referrals instead of paying placement agencies.</p>
+        <h3>How soon can I download it?</h3>
+        <p>It's an instant digital download. After completing checkout, download the ZIP file from the confirmation page. Nothing physical is shipped.</p>
       </div>
       <div class="faq-item">
-        <strong>Does this include coaching or legal advice?</strong>
+        <h3>Do I need to provide resident information?</h3>
+        <p>No. These are blank templates, and you don't need to enter any resident information to buy or customize them. The templates also include reminders to keep resident details out of your outreach and public posts.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is this a subscription?</h3>
+        <p>No. Pay $79 once and keep the files to reuse whenever a bed opens.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does this include coaching or legal advice?</h3>
         <p>No. Digital download only — no coaching calls, paid ads, or legal/licensing advice.</p>
       </div>
+      </div>
     </section>
 
+    <div class="closing">
+      <h2>Have everything ready for your next open bed.</h2>
+      <p>OpenBed Kit · $79 once · Instant download</p>
+      <a href="#get-kit">Get OpenBed Kit</a>
+    </div>
+  </main>
     <footer>
       OpenBed Kit · Digital download only · No coaching calls, no paid ads, no legal or licensing advice.
     </footer>
-  </main>
+  </div>
 </body>
 </html>
